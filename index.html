@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Custom Umbrella</title>
+  </head>
+  <body>
+    <div id="app" class="app-container">
+      <div class="umbrella-preview">
+        <div class="umbrella-container">
+          <img
+            id="umbrella-image"
+            class="umbrella-image"
+            src=""
+            alt="Umbrella"
+          />
+          <img
+            id="logo-preview"
+            class="logo-preview"
+            src=""
+            alt="Logo"
+            style="display: none"
+          />
+          <div id="loader" class="loader" style="display: none">
+            <img
+              src="asserts/loader_icon.svg"
+              alt="Loading..."
+              class="loader-icon"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <h1>Custom Umbrella</h1>
+
+        <div class="color-selector"></div>
+
+        <div class="upload-section">
+          <h3>Customize Your Umbrella</h3>
+          <p class="upload-text">Upload your logo for instant preview.</p>
+          <p class="upload-subtext">
+            PNG or JPG file only. Max file size is 5MB.
+          </p>
+
+          <input
+            id="fileInput"
+            type="file"
+            accept="image/png,image/jpeg"
+            class="file-input"
+          />
+          <button id="uploadBtn" class="upload-button">
+            <img src="asserts/upload_icon.svg" alt="" class="upload-icon" />
+            Upload Logo
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
